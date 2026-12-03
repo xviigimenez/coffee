@@ -1,0 +1,50 @@
+/* Design A, "Memento": the values every screen is built from. A light mode
+   (based on design B) would only redefine these. */
+
+@font-face {
+  font-family: 'IM Fell English';
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url('/fonts/im-fell-english-latin.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'IM Fell English';
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  src: url('/fonts/im-fell-english-latin-italic.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Work Sans';
+  font-weight: 300 700;
+  font-display: swap;
+  src: url('/fonts/work-sans-latin.woff2') format('woff2');
+}
+
+:root {
+  color-scheme: dark;
+
+  --ground: #14100D;      /* espresso black */
+  --surface: #201915;     /* fields and tiles */
+  --surface-on: #2A211B;  /* a selected tile */
+  --line: #3A2F27;        /* field borders */
+  --line-soft: #2C231D;   /* tile borders, dividers */
+  --line-dashed: #4A3D33;
+
+  --bone: #EDE3D1;        /* text */
+  --bone-soft: #C9BBA5;   /* secondary text */
+  --muted: #A89A86;       /* labels */
+  --faint: #8A7D6C;       /* the quietest text */
+  --off: #6E6153;         /* an empty skull */
+
+  --ember: #E0703A;       /* the one accent */
+  --ember-light: #F0915F;
+
+  --serif: 'IM Fell English', 'Iowan Old Style', Georgia, serif;
+  --sans: 'Work Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  --radius-tile: 16px;
+  --radius-field: 14px;
+  --radius-chip: 18px;
+}
