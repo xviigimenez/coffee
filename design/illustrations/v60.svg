@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke="#2B201A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+  <title>V60</title>
+  <!-- glass server -->
+  <path d="M38 76 H82 L86 100 Q86 108 78 108 H42 Q34 108 34 100 Z" fill="#DDE7EB" stroke="none"/>
+  <path d="M35.4 92 H84.6 L86 100 Q86 108 78 108 H42 Q34 108 34 100 Z" fill="#6B4430" stroke="none"/>
+  <path d="M38 76 H82 L86 100 Q86 108 78 108 H42 Q34 108 34 100 Z"/>
+  <path d="M86 82 Q98 83 96 93 Q94 100 85 99"/>
+  <path d="M41 82 L39 96" stroke="#FFFFFF" stroke-width="2" opacity="0.8"/>
+  <!-- dripper foot -->
+  <rect x="40" y="69" width="40" height="8" rx="2" fill="#ECE6DC"/>
+  <!-- ceramic cone -->
+  <path d="M22 28 H98 L74 70 H46 Z" fill="#F7F4EF"/>
+  <g stroke="#D6CCBE" stroke-width="2">
+    <path d="M34 34 L46 61"/>
+    <path d="M47 34 L56 63"/>
+    <path d="M60 34 L66 63"/>
+    <path d="M73 34 L75 58"/>
+  </g>
+  <path d="M93 37 Q106 37 104 47 Q102 55 87 54"/>
+  <rect x="18" y="23" width="84" height="8" rx="3" fill="#F7F4EF"/>
+</svg>

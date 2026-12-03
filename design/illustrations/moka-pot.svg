@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke="#2B201A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+  <title>Moka Pot</title>
+  <!-- black handle -->
+  <path d="M80 36 H93 Q100 36 99 44 L94 68 Q93 73 88 73 H82 V67 H86 Q88 67 88.5 65 L92 46 Q92.5 42 88 42 H80 Z" fill="#2B201A"/>
+  <!-- spout -->
+  <path d="M39 34 L26 29 L40 46 Z" fill="#C9CED2"/>
+  <!-- top chamber -->
+  <path d="M44 62 H76 L82 32 H38 Z" fill="#CDD2D6"/>
+  <g stroke="#9AA2A8" stroke-width="1.6">
+    <path d="M55 62 L52 32"/>
+    <path d="M65 62 L68 32"/>
+  </g>
+  <!-- lid and knob -->
+  <path d="M38 32 Q60 19 82 32 Z" fill="#BCC2C7"/>
+  <rect x="53" y="16" width="14" height="7" rx="3" fill="#2B201A"/>
+  <!-- waist -->
+  <rect x="41" y="61" width="38" height="7" rx="1.5" fill="#A9B0B6"/>
+  <!-- bottom chamber -->
+  <path d="M44 68 H76 L84 106 H36 Z" fill="#CDD2D6"/>
+  <g stroke="#9AA2A8" stroke-width="1.6">
+    <path d="M55 68 L52 106"/>
+    <path d="M65 68 L68 106"/>
+  </g>
+  <circle cx="74" cy="88" r="3" fill="#8E959B" stroke-width="1.8"/>
+  <path d="M33 106 H87"/>
+</svg>
